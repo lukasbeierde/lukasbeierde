@@ -73,7 +73,7 @@ From first sketch to shipped code. Co-founder of [Zahlenwerk Studio](https://www
 
 ## Archive
 
-| | | |
+| Field | Project | Years |
 |---|---|---|
 | Go-to-Market | [SPREAD AI](https://lukasbeier.de/en/gtm-engineering-2) | 2021–2026 |
 | Identity | [SPUR Value Partners](https://lukasbeier.de/en/identity) | 2025 |
